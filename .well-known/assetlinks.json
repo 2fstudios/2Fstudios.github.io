@@ -1,11 +1,25 @@
 [
   {
-    "relation": ["delegate_permission/common.handle_all_urls"],
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
     "target": {
       "namespace": "android_app",
       "package_name": "com.doublefgames.reflexgame",
       "sha256_cert_fingerprints": [
         "46:AE:95:E8:CC:D1:5F:BA:3C:1B:C2:34:A2:01:3B:7B:F8:A9:8D:18:A3:8E:25:20:1F:F7:BE:98:42:74:22:AB"
+      ]
+    }
+  },
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.doublefgames.wordbox",
+      "sha256_cert_fingerprints": [
+        "7E:FD:E8:A9:88:D3:FD:D2:7B:C1:A1:A9:E9:99:9D:2B:52:1A:98:C2:C4:23:97:5C:0C:A7:42:8F:86:E3:A2:ED"
       ]
     }
   }
