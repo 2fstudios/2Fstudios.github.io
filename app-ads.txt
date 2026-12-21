@@ -548,3 +548,4 @@ video.unrulymedia.com,389957698,RESELLER
 video.unrulymedia.com,947824792,RESELLER
 xandr.com,13799,RESELLER
 liftoff.ai, 6b292ef91d456b513cf16502, DIRECT, c107d686becd2d77
+facebook.com, 2316349872251801, DIRECT, c3e20eee3f780d68
